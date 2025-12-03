@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ControleProdutosPedidos")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4a4f025283e48b209020e2622874ee0997611e62")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3b8ca011e5d1fe9f5b8ba0b576a3fdae4027365d")]
 [assembly: System.Reflection.AssemblyProductAttribute("ControleProdutosPedidos")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ControleProdutosPedidos")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
